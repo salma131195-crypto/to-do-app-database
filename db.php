@@ -1,11 +1,10 @@
 <?php
-// db.php - ملف الاتصال بقاعدة البيانات
-// الاستخدام في أي ملف:  require_once 'db.php';  ثم استخدموا المتغير $pdo
+
 
 $host   = 'localhost';
 $dbname = 'todo_app';
-$user   = 'root';   // الافتراضي في XAMPP
-$pass   = '';       // الافتراضي في XAMPP (فاضي)
+$user   = 'root';  
+$pass   = '';      
 
 try {
     $pdo = new PDO(
