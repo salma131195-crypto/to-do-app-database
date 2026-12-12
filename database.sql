@@ -1,5 +1,4 @@
--- قاعدة بيانات مشروع To-Do List
--- (بيمسح الداتا بيز القديمة ويعملها من جديد فاضية)
+
 
 DROP DATABASE IF EXISTS todo_app;
 CREATE DATABASE todo_app CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
